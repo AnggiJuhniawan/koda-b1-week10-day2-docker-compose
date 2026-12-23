@@ -1,0 +1,29 @@
+# Environment configuration
+.env
+.env.*
+
+# Environment template tetap disimpan di Git
+!.env.example
+
+# Sensitive files
+secrets/
+
+# Database backup files
+backups/
+*.dump
+*.backup
+
+# Private keys
+*.pem
+*.key
+
+# Log files
+*.log
+
+# IDE configuration
+.idea/
+.vscode/
+
+# Operating system files
+.DS_Store
+Thumbs.db

@@ -1,0 +1,8 @@
+services:
+
+  postgres:
+
+    # Membuka akses database melalui localhost
+    # Digunakan oleh aplikasi lokal dan HeidiSQL
+    ports:
+      - "127.0.0.1:${POSTGRES_PORT:-5432}:5432"
